@@ -23,5 +23,5 @@ target-version = "py313"
 [dependency-groups]
 dev = [
     "pytest-homeassistant-custom-component==0.13.316",
-    "ruff==0.15.13",
+    "ruff==0.17.8",
 ]
